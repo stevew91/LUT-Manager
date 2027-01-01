@@ -1,0 +1,62 @@
+# Build output
+/target
+
+# Third-party LUTs and local working files
+/*.cube
+/Icons.rar
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+secrets.*
+credentials.*
+
+# Test photos, exported pictures and sessions (sessions contain local file paths)
+*.lutsession
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.heic
+*.3fr
+*.arw
+*.cr2
+*.cr3
+*.crw
+*.dcr
+*.dcs
+*.dng
+*.erf
+*.fff
+*.iiq
+*.kdc
+*.mef
+*.mos
+*.mrw
+*.nef
+*.nrw
+*.orf
+*.pef
+*.raf
+*.rw2
+*.rwl
+*.sr2
+*.srf
+*.srw
+
+# Screenshots for the README may be committed from here
+!/docs/*.png
+!/docs/*.jpg
+
+# Editors, system files and leftovers
+.vscode/
+.idea/
+*.tmp
+*.log
+Thumbs.db
+desktop.ini
