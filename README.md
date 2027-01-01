@@ -2,6 +2,8 @@
 
 A small, portable Windows app for creating, viewing, editing and exporting 3D LUTs (`.cube`) for DaVinci Resolve and other video editors. It is written in Rust, runs as a single EXE and works fully offline.
 
+![Screenshot](/screenshot.png)
+
 ## Features
 
 - **Create a LUT from scratch.** Open a JPG, PNG or camera RAW photo, grade it with live sliders and export the result as a `.cube` file.
